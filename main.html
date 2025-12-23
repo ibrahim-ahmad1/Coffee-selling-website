@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espressia | Coffee & Snacks</title>
+  <link rel="stylesheet" href="main.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="logo">☕ Espressia</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact_us.html">Contact</a>
+    </nav>
+    <div class="header-icons">
+  <a href="#">🛒</a>
+  <a href="login.html" id="login-btn" class="login-btn">Log In</a>
+</div>
+
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Freshly Brewed, Perfectly Served</h1>
+      <p>Your daily dose of warmth and happiness — crafted with passion at Espressia.</p>
+      <a href="menu.html" class="btn">Order Now</a>
+    </div>
+  </section>
+
+  <!-- ===== Featured Products ===== -->
+  <section class="featured">
+    <h2>Our Best Sellers</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images\cappuccino.jpeg" alt="Coffee">
+        <h3>Cappuccino</h3>
+        <p>₹150</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images\cheese_sandwich.jpg" alt="Snack">
+        <h3>Cheese Sandwich</h3>
+        <p>₹120</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images\cold_brew.jpg" alt="Coffee">
+        <h3>Cold Brew</h3>
+        <p>₹280</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+    <a href="menu.html" class="btn secondary-btn">View Full Menu</a>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="about">
+    <div class="about-content">
+      <h2>About Espressia</h2>
+      <p>At Espressia, we believe coffee is more than a drink — it’s an emotion. We handcraft every brew and snack with love, ensuring every bite and sip brightens your day.</p>
+      <div class="spacer"></div>
+      <a href="about.html" class="btn">Know More</a>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="reviews">
+      <blockquote>“Best cappuccino in town! Love the cozy vibe.”</blockquote>
+      <blockquote>“Their sandwiches taste amazing with cold brew!”</blockquote>
+      <blockquote>“Fast delivery and top-notch quality. Highly recommend!”</blockquote>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="services">
+    <div class="service">
+      <h3>☕ Freshly Brewed</h3>
+      <p>Premium beans roasted to perfection.</p>
+    </div>
+    <div class="service">
+      <h3>🚚 Fast Delivery</h3>
+      <p>Hot & fresh — delivered quickly.</p>
+    </div>
+    <div class="service">
+      <h3>💳 Secure Payments</h3>
+      <p>Safe and easy online checkout.</p>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Home</a> | 
+      <a href="menu.html">Menu</a> | 
+      <a href="about.html">About</a> | 
+      <a href="contact_us.html">Contact</a>
+    </div>
+    <p>© 2025 Espressia. All rights reserved.</p>
+    <div class="social-links">
+  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+  <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+</div>
+  </footer>
+  <script>
+  // Simulating login status (you can later replace with real logic)
+  const userLoggedIn = true; // change to false to test the other state
+
+  const headerIcons = document.querySelector(".header-icons");
+
+  // Check if user is logged in
+  if (userLoggedIn) {
+    // Remove login button if it exists
+    const existingLoginBtn = document.getElementById("login-btn");
+    if (existingLoginBtn) existingLoginBtn.remove();
+
+    // Create My Account icon
+    const accountIcon = document.createElement("a");
+    accountIcon.href = "#";
+    accountIcon.classList.add("user-icon");
+    accountIcon.innerHTML = "👤";
+
+    // Append to header icons
+    headerIcons.appendChild(accountIcon);
+  } else {
+    // If not logged in, make sure login button is visible
+    const loginBtn = document.getElementById("login-btn");
+    if (loginBtn) loginBtn.style.display = "inline-block";
+  }
+</script>
+
+
+</body>
+</html>

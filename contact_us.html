@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Us | Coffee Haven</title>
+  <link rel="stylesheet" href="contact_us.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Contact us ☕</h1>
+    <p>Together we brew a better world!</p>
+  </header>
+
+  <section>
+    <h2>Ways You Can Help</h2>
+    <div class="help-options">
+      <ul>
+        <li>💖 Buy our eco-friendly coffee products</li>
+        <li>🌍 Share our story on social media</li>
+        <li>🤝 Volunteer at our community coffee drives</li>
+        <li>💬 Send us feedback or suggestions below</li>
+      </ul>
+    </div>
+
+    <form id="helpForm">
+      <h3>Send Us a Message</h3>
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="phone no"id="phone no" placeholder="Your Phone no"required>
+      <textarea id="message" rows="5" placeholder="Your Message..." required></textarea>
+      <button type="submit">Submit</button>
+      <p class="thank-you" id="thankYou">Thank you for your message! 💚</p>
+    </form>
+  </section>
+
+  <footer>
+    <p> 9631945251 | 7903191205 </p>
+    <p>© 2025 Espressia | Brewed with Love ☕</p>
+  </footer>
+
+  <script>
+    document.getElementById('helpForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('thankYou').style.display = 'block';
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

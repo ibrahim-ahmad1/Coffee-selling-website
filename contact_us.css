@@ -1,0 +1,73 @@
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7f3ee;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #4b2e05;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #4b2e05;
+    }
+
+    .help-options {
+      margin-top: 1rem;
+      line-height: 1.8;
+    }
+
+    form {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #4b2e05;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #2e1a03;
+    }
+
+    .thank-you {
+      display: none;
+      color: green;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #4b2e05;
+      background-color: #e5d3c0;
+    }

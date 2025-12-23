@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espressia | Menu</title>
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <h1 class="logo">Espressia ☕</h1>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+
+  <!-- ===== CATEGORY FILTERS ===== -->
+  <section class="menu-categories">
+    <button class="tab active" data-category="all">All</button>
+    <button class="tab" data-category="hot-coffee">Hot Coffee</button>
+    <button class="tab" data-category="cold-coffee">Cold Coffee</button>
+    <button class="tab" data-category="savory-snacks">Savory Snacks</button>
+    <button class="tab" data-category="sweet-snacks">Sweet Snacks</button>
+  </section>
+
+  <!-- ===== SEARCH & SORT BAR ===== -->
+  <section class="menu-filters">
+    <input type="text" id="search" placeholder="🔍 Search for your favorite coffee or snack..." />
+    <select id="sort">
+      <option value="default">Sort by</option>
+      <option value="asc">Price: Low → High</option>
+      <option value="desc">Price: High → Low</option>
+    </select>
+  </section>
+
+  <!-- ===== MENU ITEMS ===== -->
+  <section class="menu-items">
+
+    <!-- ===== HOT COFFEES ===== -->
+    <div class="menu-card hot-coffee" data-name="Espresso" data-price="120">
+      <img src="images\espresso.jpg" alt="Espresso">
+      <div class="menu-info">
+        <h3>Espresso</h3>
+        <p>Strong, bold single-shot of coffee.</p>
+        <span class="price">₹120</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Americano" data-price="130">
+      <img src="images\Americano.jpeg" alt="Americano">
+      <div class="menu-info">
+        <h3>Americano</h3>
+        <p>Espresso diluted with hot water.</p>
+        <span class="price">₹130</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Cappuccino" data-price="150">
+      <img src="images\cappuccino.jpeg" alt="Cappuccino">
+      <div class="menu-info">
+        <h3>Cappuccino</h3>
+        <p>Espresso with steamed milk and foam.</p>
+        <span class="price">₹150</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Cafe Latte" data-price="160">
+      <img src="images\coffee_lattle.jpeg" alt="Cafe Latte">
+      <div class="menu-info">
+        <h3>Café Latte</h3>
+        <p>Smooth coffee with milk blend.</p>
+        <span class="price">₹160</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Mocha" data-price="170">
+      <img src="images\mocha.jpeg" alt="Mocha">
+      <div class="menu-info">
+        <h3>Mocha</h3>
+        <p>Coffee with chocolate and milk.</p>
+        <span class="price">₹170</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Flat White" data-price="160">
+      <img src="images\flat white.jpeg" alt="Flat White">
+      <div class="menu-info">
+        <h3>Flat White</h3>
+        <p>Smooth espresso with microfoam milk.</p>
+        <span class="price">₹160</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Macchiato" data-price="140">
+      <img src="images\Machiato.jpeg" alt="Macchiato">
+      <div class="menu-info">
+        <h3>Macchiato</h3>
+        <p>Espresso marked with milk foam.</p>
+        <span class="price">₹140</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Caramel Latte" data-price="180">
+      <img src="images\caramel_latte.jpeg" alt="Caramel Latte">
+      <div class="menu-info">
+        <h3>Caramel Latte</h3>
+        <p>Sweet latte with caramel flavor.</p>
+        <span class="price">₹180</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Hazelnut Latte" data-price="180">
+      <img src="images\hazulnut_latte.jpeg" alt="Hazelnut Latte">
+      <div class="menu-info">
+        <h3>Hazelnut Latte</h3>
+        <p>Rich latte with nutty hazelnut flavor.</p>
+        <span class="price">₹180</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card hot-coffee" data-name="Irish Coffee" data-price="200">
+      <img src="images\irish_coffee.jpeg" alt="Irish Coffee">
+      <div class="menu-info">
+        <h3>Irish Coffee</h3>
+        <p>Coffee blended with cream and Irish flavor.</p>
+        <span class="price">₹200</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- ===== COLD COFFEES ===== -->
+    <div class="menu-card cold-coffee" data-name="Cold Brew" data-price="160">
+      <img src="images\cold_brew.jpg" alt="Cold Brew">
+      <div class="menu-info">
+        <h3>Cold Brew</h3>
+        <p>Slow-brewed cold coffee for smooth taste.</p>
+        <span class="price">₹160</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Iced Americano" data-price="150">
+      <img src="images\iced_americano.jpeg" alt="Iced Americano">
+      <div class="menu-info">
+        <h3>Iced Americano</h3>
+        <p>Refreshing espresso with chilled water.</p>
+        <span class="price">₹150</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Iced Latte" data-price="160">
+      <img src="images/iced-latte.jpg" alt="Iced Latte">
+      <div class="menu-info">
+        <h3>Iced Latte</h3>
+        <p>Chilled espresso with milk.</p>
+        <span class="price">₹160</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Iced Mocha" data-price="170">
+      <img src="images/iced-mocha.jpg" alt="Iced Mocha">
+      <div class="menu-info">
+        <h3>Iced Mocha</h3>
+        <p>Cold coffee with chocolate blend.</p>
+        <span class="price">₹170</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Frappuccino" data-price="180">
+      <img src="images\iced_frappuccino.jpeg" alt="Frappuccino">
+      <div class="menu-info">
+        <h3>Frappuccino</h3>
+        <p>Sweet and creamy cold coffee blend.</p>
+        <span class="price">₹180</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Vanilla Iced Coffee" data-price="160">
+      <img src="images\vanila_iced.jpeg" alt="Vanilla Iced Coffee">
+      <div class="menu-info">
+        <h3>Vanilla Iced Coffee</h3>
+        <p>Chilled coffee with vanilla flavor.</p>
+        <span class="price">₹160</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Chocolate Cold Coffee" data-price="170">
+      <img src="images\chocolate_cold_coffee.jpeg" alt="Chocolate Cold Coffee">
+      <div class="menu-info">
+        <h3>Chocolate Cold Coffee</h3>
+        <p>Sweet cold coffee with cocoa flavor.</p>
+        <span class="price">₹170</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card cold-coffee" data-name="Coffee Milkshake" data-price="190">
+      <img src="images\coffee_milk_shake.jpeg" alt="Coffee Milkshake">
+      <div class="menu-info">
+        <h3>Coffee Milkshake</h3>
+        <p>Rich milkshake with espresso flavor.</p>
+        <span class="price">₹190</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- ===== SAVORY SNACKS ===== -->
+    <div class="menu-card savory-snacks" data-name="Veg Sandwich" data-price="90">
+      <img src="images\veg_sandwich.jpeg" alt="Veg Sandwich">
+      <div class="menu-info">
+        <h3>Veg Sandwich</h3>
+        <p>Fresh vegetables layered between toasted bread.</p>
+        <span class="price">₹90</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Grilled Cheese Sandwich" data-price="120">
+      <img src="images\grilled_cheese_sandwich.jpeg" alt="Grilled Cheese Sandwich">
+      <div class="menu-info">
+        <h3>Grilled Cheese Sandwich</h3>
+        <p>Melted cheese between crispy grilled bread.</p>
+        <span class="price">₹120</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Chicken Sandwich" data-price="140">
+      <img src="images\chicken_sandwich.jpeg" alt="Chicken Sandwich">
+      <div class="menu-info">
+        <h3>Chicken Sandwich</h3>
+        <p>Grilled chicken with fresh lettuce and sauce.</p>
+        <span class="price">₹140</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Veg Wrap" data-price="100">
+      <img src="images\veg_wrap.jpeg" alt="Veg Wrap">
+      <div class="menu-info">
+        <h3>Veg Wrap</h3>
+        <p>Healthy vegetable wrap with soft tortilla.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Chicken Wrap" data-price="130">
+      <img src="images\chicken_wrap.jpeg" alt="Chicken Wrap">
+      <div class="menu-info">
+        <h3>Chicken Wrap</h3>
+        <p>Soft tortilla stuffed with spiced chicken.</p>
+        <span class="price">₹130</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Garlic Bread" data-price="90">
+      <img src="images\Garlic_bread.jpeg" alt="Garlic Bread">
+      <div class="menu-info">
+        <h3>Garlic Bread</h3>
+        <p>Toasted bread brushed with garlic butter.</p>
+        <span class="price">₹90</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="French Fries" data-price="100">
+      <img src="images\French_fries.jpeg" alt="French Fries">
+      <div class="menu-info">
+        <h3>French Fries</h3>
+        <p>Crispy golden fries with salt seasoning.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Cheese Nachos" data-price="110">
+      <img src="images\Cheese_nachos.jpeg" alt="Cheese Nachos">
+      <div class="menu-info">
+        <h3>Cheese Nachos</h3>
+        <p>Crunchy nachos served with melted cheese dip.</p>
+        <span class="price">₹110</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Veg Puff" data-price="80">
+      <img src="images\veg_puff.jpeg" alt="Veg Puff">
+      <div class="menu-info">
+        <h3>Veg Puff</h3>
+        <p>Flaky puff filled with spicy veggies.</p>
+        <span class="price">₹80</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card savory-snacks" data-name="Chicken Puff" data-price="100">
+      <img src="images\Chicken_puff.jpeg" alt="Chicken Puff">
+      <div class="menu-info">
+        <h3>Chicken Puff</h3>
+        <p>Flaky puff filled with spicy chicken.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- ===== SWEET SNACKS ===== -->
+    <div class="menu-card sweet-snacks" data-name="Chocolate Muffin" data-price="100">
+      <img src="images\Chocolate_muffin.jpeg" alt="Chocolate Muffin">
+      <div class="menu-info">
+        <h3>Chocolate Muffin</h3>
+        <p>Rich and moist chocolate-flavored muffin.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Blueberry Muffin" data-price="110">
+      <img src="images\bluberry_muffin.jpeg" alt="Blueberry Muffin">
+      <div class="menu-info">
+        <h3>Blueberry Muffin</h3>
+        <p>Soft muffin filled with fresh blueberries.</p>
+        <span class="price">₹110</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Croissant" data-price="90">
+      <img src="images\Croissant.jpeg" alt="Croissant">
+      <div class="menu-info">
+        <h3>Croissant</h3>
+        <p>Flaky buttery French pastry.</p>
+        <span class="price">₹90</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Brownie" data-price="130">
+      <img src="images\Brownie.jpeg" alt="Brownie">
+      <div class="menu-info">
+        <h3>Brownie</h3>
+        <p>Soft, fudgy brownie with cocoa flavor.</p>
+        <span class="price">₹130</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Donut" data-price="90">
+      <img src="images\Donuts.jpeg" alt="Donut">
+      <div class="menu-info">
+        <h3>Donut</h3>
+        <p>Sweet soft ring-shaped treat.</p>
+        <span class="price">₹90</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Waffle" data-price="120">
+      <img src="images\Waffle.jpeg" alt="Waffle">
+      <div class="menu-info">
+        <h3>Waffle</h3>
+        <p>Crispy golden waffle served warm.</p>
+        <span class="price">₹120</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Pancake" data-price="130">
+      <img src="images\Pancake.jpeg" alt="Pancake">
+      <div class="menu-info">
+        <h3>Pancake</h3>
+        <p>Soft fluffy pancake served with syrup.</p>
+        <span class="price">₹130</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Cookies" data-price="90">
+      <img src="images\Cookies.jpeg" alt="Cookies">
+      <div class="menu-info">
+        <h3>Cookies</h3>
+        <p>Freshly baked cookies with choco chips.</p>
+        <span class="price">₹90</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Banana Bread" data-price="100">
+      <img src="images\Banana_bread.jpeg" alt="Banana Bread">
+      <div class="menu-info">
+        <h3>Banana Bread</h3>
+        <p>Moist bread with ripe banana flavor.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-card sweet-snacks" data-name="Cupcake" data-price="100">
+      <img src="images\Cupcake.jpeg" alt="Cupcake">
+      <div class="menu-info">
+        <h3>Cupcake</h3>
+        <p>Soft mini cake topped with frosting.</p>
+        <span class="price">₹100</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+  </section>
+  <!-- ===== FLOATING CART ICON ===== -->
+<div class="cart-icon">
+  🛒 <span id="cart-count">0</span>
+</div>
+ <!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-content">
+    <h3>Espressia Coffee ☕</h3>
+    <p>Brewing happiness since 2025. Fresh coffee, warm vibes.</p>
+
+    <div class="social-icons">
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+    </div>
+
+    <p class="footer-note">© 2025 Espressia. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="menu.js"></script>
+</body>
+</html>

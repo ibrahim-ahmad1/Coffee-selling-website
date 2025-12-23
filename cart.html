@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espressia | Cart</title>
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <h1 class="logo">Espressia ☕</h1>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html" class="active">Cart</a>
+    </nav>
+  </header>
+
+  <!-- ===== CART SECTION ===== -->
+  <section class="cart-section">
+    <h2 class="cart-title">Your Cart</h2>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <!-- Empty Cart -->
+    <div id="empty-cart" class="empty-cart">
+      <i class="fas fa-shopping-cart"></i>
+      <h3>Your Cart is Empty</h3>
+      <p>Add something from our menu and make your day better ☕</p>
+      <button id="go-menu" class="btn">Go to Menu</button>
+
+      <div class="suggestions">
+        <h4>Popular Suggestions</h4>
+        <div class="suggestion-list">
+          <div class="suggestion-item" data-name="Cappuccino" data-price="150">
+            <img src="images/cappuccino.jpg" alt="Cappuccino">
+            <p>Cappuccino</p>
+            <button class="add-suggestion">Add</button>
+          </div>
+          <div class="suggestion-item" data-name="Cold Brew" data-price="160">
+            <img src="images/coldbrew.jpg" alt="Cold Brew">
+            <p>Cold Brew</p>
+            <button class="add-suggestion">Add</button>
+          </div>
+          <div class="suggestion-item" data-name="Brownie" data-price="130">
+            <img src="images/brownie.jpg" alt="Brownie">
+            <p>Brownie</p>
+            <button class="add-suggestion">Add</button>
+          </div>
+          <div class="suggestion-item" data-name="Veg Sandwich" data-price="90">
+            <img src="images/veg-sandwich.jpg" alt="Veg Sandwich">
+            <p>Veg Sandwich</p>
+            <button class="add-suggestion">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div id="cart-summary" class="cart-summary">
+      <h3>Order Summary</h3>
+      <p>Total Items: <span id="total-items">0</span></p>
+      <p>Total Amount: ₹<span id="total-amount">0</span></p>
+      <button id="checkout" class="btn">Proceed to Checkout</button>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Espressia Coffee ☕</h3>
+      <p>Brewing happiness since 2025. Fresh coffee, warm vibes.</p>
+
+      <div class="social-icons">
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="footer-note">© 2025 Espressia. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>
